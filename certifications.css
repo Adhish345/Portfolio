@@ -1,0 +1,83 @@
+/* ── certifications.css ── */
+.certifications { background: var(--bg-2); }
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.cert-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+  transition: var(--transition);
+}
+.cert-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-card), var(--shadow-cyan);
+}
+
+.cert-status {
+  position: absolute;
+  top: 16px; right: 16px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 100px;
+}
+.cert-status.earned      { color: #22c55e; background: rgba(34,197,94,0.12); border: 1px solid rgba(34,197,94,0.3); }
+.cert-status.in-progress { color: #f59e0b; background: rgba(245,158,11,0.12); border: 1px solid rgba(245,158,11,0.3); }
+.cert-status.planned     { color: #94a3b8; background: rgba(148,163,184,0.1); border: 1px solid rgba(148,163,184,0.2); }
+
+.cert-icon {
+  font-size: 2rem;
+  color: var(--cyan);
+  margin-bottom: 4px;
+}
+
+.cert-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.35;
+  padding-right: 60px;
+}
+.cert-org {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--cyan);
+}
+.cert-date, .cert-id {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.cert-date i { color: var(--cyan); }
+.cert-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--cyan);
+  margin-top: 8px;
+  transition: var(--transition);
+}
+.cert-link:hover { gap: 10px; }
+
+@media (max-width: 960px)  { .certs-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 540px)  { .certs-grid { grid-template-columns: 1fr; } }

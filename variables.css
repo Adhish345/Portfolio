@@ -1,0 +1,40 @@
+/* ── variables.css ── Design Tokens ── */
+:root {
+  /* Palette */
+  --bg:           #0A0F1E;
+  --bg-2:         #0F1629;
+  --bg-card:      #131C30;
+  --bg-card-hover:#182035;
+  --border:       rgba(0, 212, 255, 0.12);
+  --border-hover: rgba(0, 212, 255, 0.35);
+
+  /* Accent */
+  --cyan:         #00D4FF;
+  --cyan-dim:     rgba(0, 212, 255, 0.15);
+  --cyan-glow:    rgba(0, 212, 255, 0.25);
+  --purple:       #7C3AED;
+  --purple-dim:   rgba(124, 58, 237, 0.15);
+
+  /* Text */
+  --text-primary:   #E8F4FD;
+  --text-secondary: #8BA3BC;
+  --text-muted:     #4A6278;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body:    'Inter', sans-serif;
+  --font-mono:    'JetBrains Mono', monospace;
+
+  /* Spacing */
+  --section-py:   100px;
+  --container:    1160px;
+  --radius:       12px;
+  --radius-lg:    20px;
+
+  /* Shadows */
+  --shadow-card:  0 4px 24px rgba(0,0,0,0.4);
+  --shadow-cyan:  0 0 32px rgba(0,212,255,0.2);
+
+  /* Transitions */
+  --transition:   0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}

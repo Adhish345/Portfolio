@@ -1,0 +1,70 @@
+/* ── skills.css ── */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.skill-category {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  transition: var(--transition);
+}
+.skill-category:hover {
+  border-color: var(--border-hover);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3), 0 0 0 1px var(--border-hover);
+  transform: translateY(-4px);
+}
+
+.skill-cat-title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.skill-cat-title i { color: var(--cyan); font-size: 0.9rem; }
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.skill-tag {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--cyan);
+  background: var(--cyan-dim);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 5px 12px;
+  transition: var(--transition);
+  cursor: default;
+}
+.skill-tag:hover {
+  background: rgba(0,212,255,0.25);
+  border-color: var(--cyan);
+  transform: translateY(-2px);
+}
+
+/* Learning card */
+.skill-learning {
+  background: linear-gradient(135deg, rgba(124,58,237,0.1), rgba(0,212,255,0.06));
+  border-color: rgba(124,58,237,0.25);
+}
+.skill-learning:hover { border-color: rgba(124,58,237,0.5); }
+.skill-learning .skill-cat-title i { color: #a78bfa; }
+.learning-text {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+@media (max-width: 960px) { .skills-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 540px) { .skills-grid { grid-template-columns: 1fr; } }
